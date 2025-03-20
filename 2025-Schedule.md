@@ -1,6 +1,6 @@
 ## Month | Topic | Presenters | Date/time/location 
 ***
-April | GitHub | Andrea and Nate | TBD/TBD/MPCA
+### April | GitHub | Andrea and Nate | TBD/TBD/MPCA
 
 ***
 
